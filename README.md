@@ -1,6 +1,6 @@
-# Laboratório Saúde + 
+# Laboratório Saúde + | Tema Power BI (azul pastel)
 
-Tema JSON personalizado para o dashboard **Desempenho de Atendimento - Laboratório Saúde +**, um projeto de estudo em Power BI sobre metas de faturamento e de atendimentos de um laboratório fictício.
+Identidade visual (tema JSON) do dashboard **Desempenho de Atendimento - Laboratório Saúde +**, projeto de estudo em Power BI sobre metas de faturamento e de atendimentos de um laboratório fictício.
 
 ![Prévia do dashboard](docs/dashboard.png)
 
@@ -12,14 +12,6 @@ Tema JSON personalizado para o dashboard **Desempenho de Atendimento - Laborató
 | `docs/dashboard.png` | Print do dashboard com o tema aplicado |
 
 > O arquivo `.pbix` e os dados não fazem parte deste repositório. O projeto foi feito para estudo, com dados fictícios.
-
-## Como aplicar o tema
-
-1. Abra o Power BI Desktop.
-2. Vá em **Exibição → Temas → Procurar temas**.
-3. Selecione o arquivo `Tema.json` e confirme.
-
-> Visuais com cor ou fonte formatadas manualmente ignoram o tema. Nesses casos, use **Redefinir para padrão** no visual.
 
 ## Paleta
 
@@ -39,8 +31,6 @@ O mapa de calor usa um degradê de `#E9EEF5` (menor valor) a `#2F5D8C` (maior va
 - **DIN**: títulos e rótulos.
 - **DIN Light**: números grandes dos cartões.
 
-São fontes disponíveis no Power BI. Se uma fonte não existir no computador de quem abrir, o Power BI usa uma fonte reserva.
-
 ## Sobre o projeto
 
 O dashboard mostra:
@@ -50,8 +40,8 @@ O dashboard mostra:
 - fluxo de atendimento por dia da semana e hora, em mapa de calor;
 - caixa de insight dinâmica com o horário de pico.
 
-Case completo no portfólio: [[link do Notion]](https://app.notion.com/p/Case-5-Desempenho-de-Atendimento-Metas-e-insights-CSV-BI-4365a7e8bd73803eab7cffd6a17c6645?source=copy_link)
+Case completo no portfólio: ✏️ [link do Notion]
 
 ## Autoria
 
-Marina Suzuki
+Marina Suzuki · ✏️ [link do LinkedIn]
