@@ -50,8 +50,8 @@ O dashboard mostra:
 - fluxo de atendimento por dia da semana e hora, em mapa de calor;
 - caixa de insight dinâmica com o horário de pico.
 
-Case completo no portfólio: ✏️ [link do Notion]
+Case completo no portfólio: [[link do Notion]](https://app.notion.com/p/Case-5-Desempenho-de-Atendimento-Metas-e-insights-CSV-BI-4365a7e8bd73803eab7cffd6a17c6645?source=copy_link)
 
 ## Autoria
 
-Marina Suzuki · ✏️ [link do LinkedIn]
+Marina Suzuki
