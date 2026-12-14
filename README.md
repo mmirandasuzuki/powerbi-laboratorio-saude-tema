@@ -1,4 +1,4 @@
-# Laboratório Saúde + | Tema Power BI (azul pastel)
+# Laboratório Saúde + 
 
 Tema JSON personalizado para o dashboard **Desempenho de Atendimento - Laboratório Saúde +**, um projeto de estudo em Power BI sobre metas de faturamento e de atendimentos de um laboratório fictício.
 
