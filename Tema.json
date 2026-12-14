@@ -1,0 +1,32 @@
+﻿{
+  "name": "Laboratorio Saude Azul Pastel",
+  "dataColors": ["#8DB3E2","#2F5D8C","#E58F7A","#7CC4B8","#F2C879","#B7C6D4","#5B8DB8","#A9C9E8","#9AAFC2","#D98BA0","#6FA8A0","#7D9AB3"],
+  "good": "#7CC4B8",
+  "neutral": "#F2C879",
+  "bad": "#E58F7A",
+  "maximum": "#2F5D8C",
+  "center": "#8DB3E2",
+  "minimum": "#E9EEF5",
+  "null": "#B7C6D4",
+  "tableAccent": "#8DB3E2",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "transparency": 100 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 100 }
+        ]
+      }
+    }
+  },
+  "foregroundNeutralSecondary": "#5B6B7F",
+  "textClasses": {
+    "label":   { "fontFace": "DIN", "fontSize": 14, "color": "#4A5B70" },
+    "title":   { "fontFace": "DIN", "fontSize": 20, "color": "#2F3E52" },
+    "callout": { "fontFace": "DIN Light", "fontSize": 24, "color": "#2F3E52" }
+  }
+}
