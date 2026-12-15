@@ -1,6 +1,6 @@
 # Laboratório Saúde + 
 
-Identidade visual (tema JSON) do dashboard **Desempenho de Atendimento - Laboratório Saúde +**, projeto de estudo em Power BI sobre metas de faturamento e de atendimentos de um laboratório fictício.
+Identidade visual (Tema.JSON) do dashboard **Desempenho de Atendimento - Laboratório Saúde +**, projeto de estudo em Power BI sobre metas de faturamento e de atendimentos de um laboratório fictício.
 
 ![Prévia do dashboard](visao_geral.png)
 
