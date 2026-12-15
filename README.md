@@ -9,7 +9,7 @@ Identidade visual (Tema.JSON) do dashboard **Desempenho de Atendimento - Laborat
 | Arquivo | Descrição |
 | --- | --- |
 | `Tema.json` | Tema do Power BI: paleta em azul pastel, tipografia DIN e cores de status |
-| `docs/dashboard.png` | Print do dashboard com o tema aplicado |
+| `visao_geral.png` | Print do dashboard com o tema aplicado |
 
 > O arquivo `.pbix` e os dados não fazem parte deste repositório. O projeto foi feito para estudo, com dados fictícios.
 
@@ -40,8 +40,8 @@ O dashboard mostra:
 - fluxo de atendimento por dia da semana e hora, em mapa de calor;
 - caixa de insight dinâmica com o horário de pico.
 
-Case completo no portfólio: ✏️ [link do Notion]
+Case completo no portfólio: [https://app.notion.com/p/Case-5-Desempenho-de-Atendimento-Metas-e-insights-CSV-BI-4365a7e8bd73803eab7cffd6a17c6645?source=copy_link]
 
 ## Autoria
 
-Marina Suzuki · ✏️ [link do LinkedIn]
+Marina Suzuki ·
